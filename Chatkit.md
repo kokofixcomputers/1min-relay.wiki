@@ -6,7 +6,9 @@ Then, click Custom Model
 
 <img width="613" alt="Screenshot 2025-01-24 at 8 17 42 PM" src="https://github.com/user-attachments/assets/5fe50c1a-a8df-4f6e-a957-3ed62d142772" />
 
-And then fill in the details
+And then fill in the details.
+Important notes:
+1. For chatkit, it requires the direct url to the `/v1/chat/completions` endpoint. AS shown in the image below.
 
 <img width="605" alt="image" src="https://github.com/user-attachments/assets/0657e2ae-21bd-4118-b69a-58e5b0814b5a" />
 
